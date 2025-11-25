@@ -1,0 +1,24 @@
+﻿@model Eonixinfotech_Practical.Models.Product
+
+@{
+    ViewData["Title"] = "Create Product";
+}
+
+<div class="container mt-4">
+    <h2>Create Product</h2>
+    <hr />
+
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="alert alert-danger">
+            @Html.ValidationSummary(false)
+        </div>
+    }
+
+    <form asp-action="Create" method="post">
+        @Html.Partial("_ProductForm", Model)
+
+        <button type="submit" class="btn btn-primary mt-2">Create</button>
+        <a asp-action="Index" class="btn btn-secondary mt-2">Back</a>
+    </form>
+</div>

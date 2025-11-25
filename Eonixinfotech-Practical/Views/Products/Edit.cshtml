@@ -1,0 +1,26 @@
+﻿@model Eonixinfotech_Practical.Models.Product
+
+@{
+    ViewData["Title"] = "Edit Product";
+}
+
+<div class="container mt-4">
+    <h2>Edit Product</h2>
+    <hr />
+
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div class="alert alert-danger">
+            @Html.ValidationSummary(false)
+        </div>
+    }
+
+    <form asp-action="Edit" method="post">
+        <input type="hidden" asp-for="Id" />
+
+        @Html.Partial("_ProductForm", Model)
+
+        <button type="submit" class="btn btn-success mt-2">Update</button>
+        <a asp-action="Index" class="btn btn-secondary mt-2">Back</a>
+    </form>
+</div>
