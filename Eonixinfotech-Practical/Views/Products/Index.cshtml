@@ -11,9 +11,12 @@
 
         @if (User.Identity.IsAuthenticated)
         {
-            <a asp-action="Create" class="btn btn-primary">
-                <i class="bi bi-plus-circle"></i> Add Product
-            </a>
+            <div>
+                <a asp-action="Stats" class="btn btn-info">View Statistics</a>
+                <a asp-action="Create" class="btn btn-primary">
+                    <i class="bi bi-plus-circle"></i> Add Product
+                </a>
+            </div>
         }
     </div>
 

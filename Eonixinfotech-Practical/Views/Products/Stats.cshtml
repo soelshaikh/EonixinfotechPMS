@@ -1,0 +1,48 @@
+﻿@model Eonixinfotech_Practical.Models.ProductStats
+@{
+    ViewData["Title"] = "Product Statistics";
+}
+
+<div class="container mt-4">
+    <h2>Product Statistics</h2>
+    <hr />
+
+    <table class="table table-bordered table-striped">
+        <tbody>
+            <tr>
+                <th>Total Products</th>
+                <td>@Model.TotalProducts</td>
+            </tr>
+            <tr>
+                <th>Total Quantity</th>
+                <td>@Model.TotalQty</td>
+            </tr>
+            <tr>
+                <th>Total Cost Value</th>
+                <td>@Model.TotalCostValue?.ToString("N2")</td>
+            </tr>
+            <tr>
+                <th>Total Sales Value</th>
+                <td>@Model.TotalSalesValue?.ToString("N2")</td>
+            </tr>
+            <tr>
+                <th>Average Cost Price</th>
+                <td>@Model.AvgCostPrice?.ToString("N2")</td>
+            </tr>
+            <tr>
+                <th>Average Sales Price</th>
+                <td>@Model.AvgSalesPrice?.ToString("N2")</td>
+            </tr>
+            <tr>
+                <th>Max Sales Price</th>
+                <td>@Model.MaxSalesPrice?.ToString("N2")</td>
+            </tr>
+            <tr>
+                <th>Min Cost Price</th>
+                <td>@Model.MinCostPrice?.ToString("N2")</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a asp-action="Index" class="btn btn-secondary">Back to Products</a>
+</div>

@@ -111,6 +111,20 @@ namespace Eonixinfotech_Practical.Controllers
             return RedirectToAction(nameof(Index));
         }
 
+        [AllowAnonymous] 
+        public async Task<IActionResult> Stats()
+        {
+            var stats = await _productService.GetProductStatsAsync();
+
+            if (stats == null)
+            {
+                TempData["Error"] = "No statistics available.";
+                return RedirectToAction("Index");
+            }
+
+            return View(stats);
+        }
+
         private void ValidateProduct(Product product)
         {
             if (product.ProductNo <= 0)
