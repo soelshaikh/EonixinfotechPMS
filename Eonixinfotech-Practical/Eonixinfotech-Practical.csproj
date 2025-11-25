@@ -13,4 +13,9 @@
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
 	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="SqlFiles\Functions\" />
+	  <Folder Include="SqlFiles\Tables\" />
+	  <Folder Include="SqlFiles\Store Procedures\" />
+	</ItemGroup>
 </Project>

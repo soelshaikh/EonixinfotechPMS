@@ -9,8 +9,6 @@ namespace Eonixinfotech_Practical.Models
 
         public DateTime CreatedDate { get; set; }
 
-        public DateTime? ModifiedDate { get; set; }
-
         protected BaseEntity()
         {
             CreatedDate = DateTime.Now;
